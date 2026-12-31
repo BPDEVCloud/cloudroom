@@ -40,7 +40,7 @@
     "@cloudroom/host-daemon-contract": "workspace:*",
     "room-runtime": "workspace:*",
     "electron-updater": "^6.8.11",
-    "ws": "^8.19.0",
+    "ws": "^8.23.4",
     "zod": "^4.3.6"
   },
   "devDependencies": {

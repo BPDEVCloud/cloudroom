@@ -19,7 +19,7 @@
     "@cloudroom/domain": "workspace:*",
     "@cloudroom/host-daemon-contract": "workspace:*",
     "@cloudroom/process-utils": "workspace:*",
-    "zod": "4.3.6"
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "@cloudroom/tsconfig": "workspace:*",
