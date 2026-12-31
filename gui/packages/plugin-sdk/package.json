@@ -154,7 +154,7 @@
     "typecheck": "bun check"
   },
   "dependencies": {
-    "cross-spawn": "^7.1.2",
+    "cross-spawn": "^8.0.0",
     "zod": "^4.6.5"
   },
   "devDependencies": {
@@ -172,7 +172,7 @@
     "better-sqlite3": "13.0.3",
     "cron-parser": "^5.5.0",
     "esbuild": "^0.28.0",
-    "hono": "4.13.16",
+    "hono": "4.13.26",
     "jsdom": "^29.0.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",

@@ -41,7 +41,7 @@
     "test": "vitest run --config vitest.config.ts"
   },
   "dependencies": {
-    "cross-spawn": "^7.1.2"
+    "cross-spawn": "^8.0.0"
   },
   "devDependencies": {
     "@cloudroom/tsconfig": "workspace:*",
